@@ -18,10 +18,11 @@ public class Calculator3 {
         double r = (annual / 12) / 100;
         double n = (yearPayOut * 12);
         double start = ( 1 + r);
-        double exponent = -(n);
+        double exponent = (-n);
         double numerator = Math.pow(start, exponent);
         double subtraction = ( 1 - numerator);
-        double pV = pmt * subtraction;
+        double division = (subtraction / r);
+        double pV = pmt * division;
 
         System.out.println("Your present value of the annuity is: " + pV);
 
